@@ -1,0 +1,20 @@
+[
+    {
+        "sample_id": "LAB-0004",
+        "sample_name": "Sunscreen",
+        "sample_type": "Cosmetic",
+        "received_date": "2026-12-10",
+        "source": "Company D",
+        "status": "Received",
+        "description": "SPF 50 sunscreen"
+    },
+    {
+        "sample_id": "LAB-0005",
+        "sample_name": "Hand Cream",
+        "sample_type": "Cosmetic",
+        "received_date": "2026-12-10",
+        "source": "Company E",
+        "status": "Received",
+        "description": "Moisturizing hand cream"
+    }
+]
