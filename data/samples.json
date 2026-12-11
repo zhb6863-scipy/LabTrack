@@ -16,5 +16,14 @@
         "source": "Company E",
         "status": "Received",
         "description": "Moisturizing hand cream"
+    },
+    {
+        "sample_id": "LAB-0006",
+        "sample_name": "Shampoo",
+        "sample_type": "Cosmetic",
+        "received_date": "2026-12-10",
+        "source": "Company F",
+        "status": "Received",
+        "description": "Anti-dandruff shampoo"
     }
 ]
